@@ -1,0 +1,1348 @@
+{
+  "questions_used": 30,
+  "questions_dropped": [],
+  "results": {
+    "bm25": {
+      "hit@1": 0.6667,
+      "hit@5": 0.8667,
+      "hit@10": 0.9667,
+      "mrr": 0.7629,
+      "ndcg@10": 0.7086,
+      "citation_accuracy": 0.6667
+    },
+    "tfidf": {
+      "hit@1": 0.7,
+      "hit@5": 0.9,
+      "hit@10": 0.9,
+      "mrr": 0.7678,
+      "ndcg@10": 0.7084,
+      "citation_accuracy": 0.7
+    },
+    "lsa": {
+      "hit@1": 0.6667,
+      "hit@5": 0.8667,
+      "hit@10": 0.9333,
+      "mrr": 0.7681,
+      "ndcg@10": 0.7205,
+      "citation_accuracy": 0.6667
+    },
+    "random": {
+      "hit@1": 0.0,
+      "hit@5": 0.0,
+      "hit@10": 0.0667,
+      "mrr": 0.0079,
+      "ndcg@10": 0.0062,
+      "citation_accuracy": 0.0
+    }
+  },
+  "detail": {
+    "bm25": [
+      {
+        "question": "What AI practices are prohibited in the European Union?",
+        "gold": [
+          18
+        ],
+        "top1": 258,
+        "rank": 3,
+        "cited": "Article 112 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the regulation mean by an AI system?",
+        "gold": [
+          6
+        ],
+        "top1": 4,
+        "rank": null,
+        "cited": "Article 2 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What obligations do providers of high-risk AI systems have?",
+        "gold": [
+          51
+        ],
+        "top1": 104,
+        "rank": 7,
+        "cited": "Article 41 (part 3)",
+        "correct": false
+      },
+      {
+        "question": "What must the technical documentation of a high-risk AI system contain?",
+        "gold": [
+          42,
+          43
+        ],
+        "top1": 42,
+        "rank": 1,
+        "cited": "Article 11",
+        "correct": true
+      },
+      {
+        "question": "What are the data governance requirements for high-risk AI systems?",
+        "gold": [
+          38
+        ],
+        "top1": 70,
+        "rank": 2,
+        "cited": "Article 26 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What record-keeping obligations apply to high-risk AI systems?",
+        "gold": [
+          44
+        ],
+        "top1": 53,
+        "rank": 2,
+        "cited": "Article 17 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What human oversight measures are required for high-risk AI systems?",
+        "gold": [
+          47
+        ],
+        "top1": 47,
+        "rank": 1,
+        "cited": "Article 14",
+        "correct": true
+      },
+      {
+        "question": "What accuracy, robustness and cybersecurity requirements apply?",
+        "gold": [
+          49
+        ],
+        "top1": 49,
+        "rank": 1,
+        "cited": "Article 15",
+        "correct": true
+      },
+      {
+        "question": "When must a provider carry out a conformity assessment?",
+        "gold": [
+          106,
+          107,
+          108
+        ],
+        "top1": 98,
+        "rank": 3,
+        "cited": "Article 39",
+        "correct": false
+      },
+      {
+        "question": "What does the CE marking signify?",
+        "gold": [
+          118
+        ],
+        "top1": 118,
+        "rank": 1,
+        "cited": "Article 48",
+        "correct": true
+      },
+      {
+        "question": "What transparency obligations apply to chatbots and deep fakes?",
+        "gold": [
+          121,
+          122,
+          123
+        ],
+        "top1": 122,
+        "rank": 1,
+        "cited": "Article 50 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to providers of general-purpose AI models with systemic risk?",
+        "gold": [
+          133,
+          134
+        ],
+        "top1": 133,
+        "rank": 1,
+        "cited": "Article 55",
+        "correct": true
+      },
+      {
+        "question": "What penalties apply for breaching the prohibited AI practices?",
+        "gold": [
+          235,
+          236
+        ],
+        "top1": 235,
+        "rank": 1,
+        "cited": "Article 99",
+        "correct": true
+      },
+      {
+        "question": "When does the regulation start to apply?",
+        "gold": [
+          259
+        ],
+        "top1": 294,
+        "rank": 10,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 5)",
+        "correct": false
+      },
+      {
+        "question": "Who must ensure AI literacy and what does it cover?",
+        "gold": [
+          17
+        ],
+        "top1": 17,
+        "rank": 1,
+        "cited": "Article 4",
+        "correct": true
+      },
+      {
+        "question": "What obligations do deployers of high-risk AI systems have?",
+        "gold": [
+          69,
+          70,
+          71
+        ],
+        "top1": 69,
+        "rank": 1,
+        "cited": "Article 26",
+        "correct": true
+      },
+      {
+        "question": "What is a fundamental rights impact assessment?",
+        "gold": [
+          74,
+          75,
+          76
+        ],
+        "top1": 76,
+        "rank": 1,
+        "cited": "Article 27 (part 3)",
+        "correct": true
+      },
+      {
+        "question": "How are serious incidents reported?",
+        "gold": [
+          181,
+          182,
+          183
+        ],
+        "top1": 181,
+        "rank": 1,
+        "cited": "Article 73",
+        "correct": true
+      },
+      {
+        "question": "What is post-market monitoring?",
+        "gold": [
+          179,
+          180
+        ],
+        "top1": 179,
+        "rank": 1,
+        "cited": "Article 72",
+        "correct": true
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "gold": [
+          163
+        ],
+        "top1": 286,
+        "rank": 2,
+        "cited": "3.4   Accountable and Transparent",
+        "correct": false
+      },
+      {
+        "question": "What is the right to explanation for individual decision-making?",
+        "gold": [
+          216
+        ],
+        "top1": 216,
+        "rank": 1,
+        "cited": "Article 86",
+        "correct": true
+      },
+      {
+        "question": "Which AI practices involving biometric categorisation are prohibited?",
+        "gold": [
+          20
+        ],
+        "top1": 11,
+        "rank": 3,
+        "cited": "Article 3 (part 6)",
+        "correct": false
+      },
+      {
+        "question": "What must a quality management system include?",
+        "gold": [
+          52,
+          53,
+          54
+        ],
+        "top1": 54,
+        "rank": 1,
+        "cited": "Article 17 (part 3)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to importers of high-risk AI systems?",
+        "gold": [
+          61,
+          62
+        ],
+        "top1": 61,
+        "rank": 1,
+        "cited": "Article 23",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to distributors of high-risk AI systems?",
+        "gold": [
+          63,
+          64
+        ],
+        "top1": 63,
+        "rank": 1,
+        "cited": "Article 24",
+        "correct": true
+      },
+      {
+        "question": "How are SMEs and start-ups supported under the regulation?",
+        "gold": [
+          160
+        ],
+        "top1": 160,
+        "rank": 1,
+        "cited": "Article 62",
+        "correct": true
+      },
+      {
+        "question": "What is the EU database for high-risk AI systems?",
+        "gold": [
+          177,
+          178
+        ],
+        "top1": 177,
+        "rank": 1,
+        "cited": "Article 71",
+        "correct": true
+      },
+      {
+        "question": "What are the core functions of the NIST AI Risk Management Framework?",
+        "gold": [
+          260,
+          261,
+          265
+        ],
+        "top1": 293,
+        "rank": 1,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 4)",
+        "correct": true
+      },
+      {
+        "question": "What does the NIST generative AI profile say about confabulation?",
+        "gold": [
+          332,
+          336,
+          337
+        ],
+        "top1": 313,
+        "rank": 7,
+        "cited": "5.4   Manage (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the NIST framework say about human-AI interaction and oversight?",
+        "gold": [
+          260,
+          282,
+          286
+        ],
+        "top1": 323,
+        "rank": 1,
+        "cited": "5.4   Manage (part 14)",
+        "correct": true
+      }
+    ],
+    "tfidf": [
+      {
+        "question": "What AI practices are prohibited in the European Union?",
+        "gold": [
+          18
+        ],
+        "top1": 258,
+        "rank": 2,
+        "cited": "Article 112 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the regulation mean by an AI system?",
+        "gold": [
+          6
+        ],
+        "top1": 208,
+        "rank": null,
+        "cited": "Article 80 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What obligations do providers of high-risk AI systems have?",
+        "gold": [
+          51
+        ],
+        "top1": 134,
+        "rank": null,
+        "cited": "Article 55 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What must the technical documentation of a high-risk AI system contain?",
+        "gold": [
+          42,
+          43
+        ],
+        "top1": 42,
+        "rank": 1,
+        "cited": "Article 11",
+        "correct": true
+      },
+      {
+        "question": "What are the data governance requirements for high-risk AI systems?",
+        "gold": [
+          38
+        ],
+        "top1": 54,
+        "rank": 4,
+        "cited": "Article 17 (part 3)",
+        "correct": false
+      },
+      {
+        "question": "What record-keeping obligations apply to high-risk AI systems?",
+        "gold": [
+          44
+        ],
+        "top1": 44,
+        "rank": 1,
+        "cited": "Article 12",
+        "correct": true
+      },
+      {
+        "question": "What human oversight measures are required for high-risk AI systems?",
+        "gold": [
+          47
+        ],
+        "top1": 47,
+        "rank": 1,
+        "cited": "Article 14",
+        "correct": true
+      },
+      {
+        "question": "What accuracy, robustness and cybersecurity requirements apply?",
+        "gold": [
+          49
+        ],
+        "top1": 49,
+        "rank": 1,
+        "cited": "Article 15",
+        "correct": true
+      },
+      {
+        "question": "When must a provider carry out a conformity assessment?",
+        "gold": [
+          106,
+          107,
+          108
+        ],
+        "top1": 98,
+        "rank": 4,
+        "cited": "Article 39",
+        "correct": false
+      },
+      {
+        "question": "What does the CE marking signify?",
+        "gold": [
+          118
+        ],
+        "top1": 118,
+        "rank": 1,
+        "cited": "Article 48",
+        "correct": true
+      },
+      {
+        "question": "What transparency obligations apply to chatbots and deep fakes?",
+        "gold": [
+          121,
+          122,
+          123
+        ],
+        "top1": 339,
+        "rank": 2,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 14)",
+        "correct": false
+      },
+      {
+        "question": "What obligations apply to providers of general-purpose AI models with systemic risk?",
+        "gold": [
+          133,
+          134
+        ],
+        "top1": 133,
+        "rank": 1,
+        "cited": "Article 55",
+        "correct": true
+      },
+      {
+        "question": "What penalties apply for breaching the prohibited AI practices?",
+        "gold": [
+          235,
+          236
+        ],
+        "top1": 235,
+        "rank": 1,
+        "cited": "Article 99",
+        "correct": true
+      },
+      {
+        "question": "When does the regulation start to apply?",
+        "gold": [
+          259
+        ],
+        "top1": 294,
+        "rank": null,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 5)",
+        "correct": false
+      },
+      {
+        "question": "Who must ensure AI literacy and what does it cover?",
+        "gold": [
+          17
+        ],
+        "top1": 17,
+        "rank": 1,
+        "cited": "Article 4",
+        "correct": true
+      },
+      {
+        "question": "What obligations do deployers of high-risk AI systems have?",
+        "gold": [
+          69,
+          70,
+          71
+        ],
+        "top1": 69,
+        "rank": 1,
+        "cited": "Article 26",
+        "correct": true
+      },
+      {
+        "question": "What is a fundamental rights impact assessment?",
+        "gold": [
+          74,
+          75,
+          76
+        ],
+        "top1": 76,
+        "rank": 1,
+        "cited": "Article 27 (part 3)",
+        "correct": true
+      },
+      {
+        "question": "How are serious incidents reported?",
+        "gold": [
+          181,
+          182,
+          183
+        ],
+        "top1": 181,
+        "rank": 1,
+        "cited": "Article 73",
+        "correct": true
+      },
+      {
+        "question": "What is post-market monitoring?",
+        "gold": [
+          179,
+          180
+        ],
+        "top1": 179,
+        "rank": 1,
+        "cited": "Article 72",
+        "correct": true
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "gold": [
+          163
+        ],
+        "top1": 163,
+        "rank": 1,
+        "cited": "Article 64",
+        "correct": true
+      },
+      {
+        "question": "What is the right to explanation for individual decision-making?",
+        "gold": [
+          216
+        ],
+        "top1": 216,
+        "rank": 1,
+        "cited": "Article 86",
+        "correct": true
+      },
+      {
+        "question": "Which AI practices involving biometric categorisation are prohibited?",
+        "gold": [
+          20
+        ],
+        "top1": 11,
+        "rank": 3,
+        "cited": "Article 3 (part 6)",
+        "correct": false
+      },
+      {
+        "question": "What must a quality management system include?",
+        "gold": [
+          52,
+          53,
+          54
+        ],
+        "top1": 54,
+        "rank": 1,
+        "cited": "Article 17 (part 3)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to importers of high-risk AI systems?",
+        "gold": [
+          61,
+          62
+        ],
+        "top1": 62,
+        "rank": 1,
+        "cited": "Article 23 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to distributors of high-risk AI systems?",
+        "gold": [
+          63,
+          64
+        ],
+        "top1": 64,
+        "rank": 1,
+        "cited": "Article 24 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "How are SMEs and start-ups supported under the regulation?",
+        "gold": [
+          160
+        ],
+        "top1": 160,
+        "rank": 1,
+        "cited": "Article 62",
+        "correct": true
+      },
+      {
+        "question": "What is the EU database for high-risk AI systems?",
+        "gold": [
+          177,
+          178
+        ],
+        "top1": 177,
+        "rank": 1,
+        "cited": "Article 71",
+        "correct": true
+      },
+      {
+        "question": "What are the core functions of the NIST AI Risk Management Framework?",
+        "gold": [
+          260,
+          261,
+          265
+        ],
+        "top1": 292,
+        "rank": 1,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 3)",
+        "correct": true
+      },
+      {
+        "question": "What does the NIST generative AI profile say about confabulation?",
+        "gold": [
+          332,
+          336,
+          337
+        ],
+        "top1": 313,
+        "rank": 5,
+        "cited": "5.4   Manage (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the NIST framework say about human-AI interaction and oversight?",
+        "gold": [
+          260,
+          282,
+          286
+        ],
+        "top1": 323,
+        "rank": 1,
+        "cited": "5.4   Manage (part 14)",
+        "correct": true
+      }
+    ],
+    "lsa": [
+      {
+        "question": "What AI practices are prohibited in the European Union?",
+        "gold": [
+          18
+        ],
+        "top1": 258,
+        "rank": 2,
+        "cited": "Article 112 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the regulation mean by an AI system?",
+        "gold": [
+          6
+        ],
+        "top1": 208,
+        "rank": null,
+        "cited": "Article 80 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What obligations do providers of high-risk AI systems have?",
+        "gold": [
+          51
+        ],
+        "top1": 133,
+        "rank": 8,
+        "cited": "Article 55",
+        "correct": false
+      },
+      {
+        "question": "What must the technical documentation of a high-risk AI system contain?",
+        "gold": [
+          42,
+          43
+        ],
+        "top1": 42,
+        "rank": 1,
+        "cited": "Article 11",
+        "correct": true
+      },
+      {
+        "question": "What are the data governance requirements for high-risk AI systems?",
+        "gold": [
+          38
+        ],
+        "top1": 54,
+        "rank": 4,
+        "cited": "Article 17 (part 3)",
+        "correct": false
+      },
+      {
+        "question": "What record-keeping obligations apply to high-risk AI systems?",
+        "gold": [
+          44
+        ],
+        "top1": 44,
+        "rank": 1,
+        "cited": "Article 12",
+        "correct": true
+      },
+      {
+        "question": "What human oversight measures are required for high-risk AI systems?",
+        "gold": [
+          47
+        ],
+        "top1": 47,
+        "rank": 1,
+        "cited": "Article 14",
+        "correct": true
+      },
+      {
+        "question": "What accuracy, robustness and cybersecurity requirements apply?",
+        "gold": [
+          49
+        ],
+        "top1": 49,
+        "rank": 1,
+        "cited": "Article 15",
+        "correct": true
+      },
+      {
+        "question": "When must a provider carry out a conformity assessment?",
+        "gold": [
+          106,
+          107,
+          108
+        ],
+        "top1": 98,
+        "rank": 2,
+        "cited": "Article 39",
+        "correct": false
+      },
+      {
+        "question": "What does the CE marking signify?",
+        "gold": [
+          118
+        ],
+        "top1": 118,
+        "rank": 1,
+        "cited": "Article 48",
+        "correct": true
+      },
+      {
+        "question": "What transparency obligations apply to chatbots and deep fakes?",
+        "gold": [
+          121,
+          122,
+          123
+        ],
+        "top1": 339,
+        "rank": 2,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 14)",
+        "correct": false
+      },
+      {
+        "question": "What obligations apply to providers of general-purpose AI models with systemic risk?",
+        "gold": [
+          133,
+          134
+        ],
+        "top1": 133,
+        "rank": 1,
+        "cited": "Article 55",
+        "correct": true
+      },
+      {
+        "question": "What penalties apply for breaching the prohibited AI practices?",
+        "gold": [
+          235,
+          236
+        ],
+        "top1": 235,
+        "rank": 1,
+        "cited": "Article 99",
+        "correct": true
+      },
+      {
+        "question": "When does the regulation start to apply?",
+        "gold": [
+          259
+        ],
+        "top1": 294,
+        "rank": null,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 5)",
+        "correct": false
+      },
+      {
+        "question": "Who must ensure AI literacy and what does it cover?",
+        "gold": [
+          17
+        ],
+        "top1": 17,
+        "rank": 1,
+        "cited": "Article 4",
+        "correct": true
+      },
+      {
+        "question": "What obligations do deployers of high-risk AI systems have?",
+        "gold": [
+          69,
+          70,
+          71
+        ],
+        "top1": 69,
+        "rank": 1,
+        "cited": "Article 26",
+        "correct": true
+      },
+      {
+        "question": "What is a fundamental rights impact assessment?",
+        "gold": [
+          74,
+          75,
+          76
+        ],
+        "top1": 75,
+        "rank": 1,
+        "cited": "Article 27 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "How are serious incidents reported?",
+        "gold": [
+          181,
+          182,
+          183
+        ],
+        "top1": 181,
+        "rank": 1,
+        "cited": "Article 73",
+        "correct": true
+      },
+      {
+        "question": "What is post-market monitoring?",
+        "gold": [
+          179,
+          180
+        ],
+        "top1": 179,
+        "rank": 1,
+        "cited": "Article 72",
+        "correct": true
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "gold": [
+          163
+        ],
+        "top1": 163,
+        "rank": 1,
+        "cited": "Article 64",
+        "correct": true
+      },
+      {
+        "question": "What is the right to explanation for individual decision-making?",
+        "gold": [
+          216
+        ],
+        "top1": 216,
+        "rank": 1,
+        "cited": "Article 86",
+        "correct": true
+      },
+      {
+        "question": "Which AI practices involving biometric categorisation are prohibited?",
+        "gold": [
+          20
+        ],
+        "top1": 11,
+        "rank": 2,
+        "cited": "Article 3 (part 6)",
+        "correct": false
+      },
+      {
+        "question": "What must a quality management system include?",
+        "gold": [
+          52,
+          53,
+          54
+        ],
+        "top1": 54,
+        "rank": 1,
+        "cited": "Article 17 (part 3)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to importers of high-risk AI systems?",
+        "gold": [
+          61,
+          62
+        ],
+        "top1": 62,
+        "rank": 1,
+        "cited": "Article 23 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "What obligations apply to distributors of high-risk AI systems?",
+        "gold": [
+          63,
+          64
+        ],
+        "top1": 64,
+        "rank": 1,
+        "cited": "Article 24 (part 2)",
+        "correct": true
+      },
+      {
+        "question": "How are SMEs and start-ups supported under the regulation?",
+        "gold": [
+          160
+        ],
+        "top1": 229,
+        "rank": 2,
+        "cited": "Article 96 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What is the EU database for high-risk AI systems?",
+        "gold": [
+          177,
+          178
+        ],
+        "top1": 177,
+        "rank": 1,
+        "cited": "Article 71",
+        "correct": true
+      },
+      {
+        "question": "What are the core functions of the NIST AI Risk Management Framework?",
+        "gold": [
+          260,
+          261,
+          265
+        ],
+        "top1": 292,
+        "rank": 1,
+        "cited": "3.7   Fair \u2013 with Harmful Bias Managed (part 3)",
+        "correct": true
+      },
+      {
+        "question": "What does the NIST generative AI profile say about confabulation?",
+        "gold": [
+          332,
+          336,
+          337
+        ],
+        "top1": 313,
+        "rank": 6,
+        "cited": "5.4   Manage (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What does the NIST framework say about human-AI interaction and oversight?",
+        "gold": [
+          260,
+          282,
+          286
+        ],
+        "top1": 323,
+        "rank": 1,
+        "cited": "5.4   Manage (part 14)",
+        "correct": true
+      }
+    ],
+    "random": [
+      {
+        "question": "What AI practices are prohibited in the European Union?",
+        "gold": [
+          18
+        ],
+        "top1": 295,
+        "rank": null,
+        "cited": "5.1     Govern",
+        "correct": false
+      },
+      {
+        "question": "What does the regulation mean by an AI system?",
+        "gold": [
+          6
+        ],
+        "top1": 70,
+        "rank": null,
+        "cited": "Article 26 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What obligations do providers of high-risk AI systems have?",
+        "gold": [
+          51
+        ],
+        "top1": 402,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 77)",
+        "correct": false
+      },
+      {
+        "question": "What must the technical documentation of a high-risk AI system contain?",
+        "gold": [
+          42,
+          43
+        ],
+        "top1": 268,
+        "rank": null,
+        "cited": "1.1     Understanding and Addressing Risks, Impacts, and Harms (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What are the data governance requirements for high-risk AI systems?",
+        "gold": [
+          38
+        ],
+        "top1": 381,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 56)",
+        "correct": false
+      },
+      {
+        "question": "What record-keeping obligations apply to high-risk AI systems?",
+        "gold": [
+          44
+        ],
+        "top1": 324,
+        "rank": null,
+        "cited": "5.4   Manage (part 15)",
+        "correct": false
+      },
+      {
+        "question": "What human oversight measures are required for high-risk AI systems?",
+        "gold": [
+          47
+        ],
+        "top1": 356,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 31)",
+        "correct": false
+      },
+      {
+        "question": "What accuracy, robustness and cybersecurity requirements apply?",
+        "gold": [
+          49
+        ],
+        "top1": 277,
+        "rank": null,
+        "cited": "1.2.4   Organizational Integration and Management of Risk (part 3)",
+        "correct": false
+      },
+      {
+        "question": "When must a provider carry out a conformity assessment?",
+        "gold": [
+          106,
+          107,
+          108
+        ],
+        "top1": 342,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 17)",
+        "correct": false
+      },
+      {
+        "question": "What does the CE marking signify?",
+        "gold": [
+          118
+        ],
+        "top1": 42,
+        "rank": null,
+        "cited": "Article 11",
+        "correct": false
+      },
+      {
+        "question": "What transparency obligations apply to chatbots and deep fakes?",
+        "gold": [
+          121,
+          122,
+          123
+        ],
+        "top1": 9,
+        "rank": 9,
+        "cited": "Article 3 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "What obligations apply to providers of general-purpose AI models with systemic risk?",
+        "gold": [
+          133,
+          134
+        ],
+        "top1": 376,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 51)",
+        "correct": false
+      },
+      {
+        "question": "What penalties apply for breaching the prohibited AI practices?",
+        "gold": [
+          235,
+          236
+        ],
+        "top1": 265,
+        "rank": null,
+        "cited": "6 AI RMF Profiles                                                 33 (part 6)",
+        "correct": false
+      },
+      {
+        "question": "When does the regulation start to apply?",
+        "gold": [
+          259
+        ],
+        "top1": 297,
+        "rank": null,
+        "cited": "5.1     Govern (part 3)",
+        "correct": false
+      },
+      {
+        "question": "Who must ensure AI literacy and what does it cover?",
+        "gold": [
+          17
+        ],
+        "top1": 150,
+        "rank": null,
+        "cited": "Article 59",
+        "correct": false
+      },
+      {
+        "question": "What obligations do deployers of high-risk AI systems have?",
+        "gold": [
+          69,
+          70,
+          71
+        ],
+        "top1": 163,
+        "rank": null,
+        "cited": "Article 64",
+        "correct": false
+      },
+      {
+        "question": "What is a fundamental rights impact assessment?",
+        "gold": [
+          74,
+          75,
+          76
+        ],
+        "top1": 18,
+        "rank": null,
+        "cited": "Article 5",
+        "correct": false
+      },
+      {
+        "question": "How are serious incidents reported?",
+        "gold": [
+          181,
+          182,
+          183
+        ],
+        "top1": 205,
+        "rank": null,
+        "cited": "Article 79 (part 3)",
+        "correct": false
+      },
+      {
+        "question": "What is post-market monitoring?",
+        "gold": [
+          179,
+          180
+        ],
+        "top1": 226,
+        "rank": null,
+        "cited": "Article 95",
+        "correct": false
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "gold": [
+          163
+        ],
+        "top1": 381,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 56)",
+        "correct": false
+      },
+      {
+        "question": "What is the right to explanation for individual decision-making?",
+        "gold": [
+          216
+        ],
+        "top1": 117,
+        "rank": null,
+        "cited": "Article 47 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "Which AI practices involving biometric categorisation are prohibited?",
+        "gold": [
+          20
+        ],
+        "top1": 296,
+        "rank": null,
+        "cited": "5.1     Govern (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What must a quality management system include?",
+        "gold": [
+          52,
+          53,
+          54
+        ],
+        "top1": 202,
+        "rank": null,
+        "cited": "Article 78 (part 3)",
+        "correct": false
+      },
+      {
+        "question": "What obligations apply to importers of high-risk AI systems?",
+        "gold": [
+          61,
+          62
+        ],
+        "top1": 196,
+        "rank": null,
+        "cited": "Article 76 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What obligations apply to distributors of high-risk AI systems?",
+        "gold": [
+          63,
+          64
+        ],
+        "top1": 329,
+        "rank": null,
+        "cited": "100 Bureau Drive (Mail Stop 8900) Gaithersburg, MD 20899-8900 (part 4)",
+        "correct": false
+      },
+      {
+        "question": "How are SMEs and start-ups supported under the regulation?",
+        "gold": [
+          160
+        ],
+        "top1": 304,
+        "rank": null,
+        "cited": "5.1     Govern (part 10)",
+        "correct": false
+      },
+      {
+        "question": "What is the EU database for high-risk AI systems?",
+        "gold": [
+          177,
+          178
+        ],
+        "top1": 53,
+        "rank": null,
+        "cited": "Article 17 (part 2)",
+        "correct": false
+      },
+      {
+        "question": "What are the core functions of the NIST AI Risk Management Framework?",
+        "gold": [
+          260,
+          261,
+          265
+        ],
+        "top1": 230,
+        "rank": 8,
+        "cited": "Article 97",
+        "correct": false
+      },
+      {
+        "question": "What does the NIST generative AI profile say about confabulation?",
+        "gold": [
+          332,
+          336,
+          337
+        ],
+        "top1": 289,
+        "rank": null,
+        "cited": "3.6   Privacy-Enhanced",
+        "correct": false
+      },
+      {
+        "question": "What does the NIST framework say about human-AI interaction and oversight?",
+        "gold": [
+          260,
+          282,
+          286
+        ],
+        "top1": 26,
+        "rank": null,
+        "cited": "Article 5 (part 9)",
+        "correct": false
+      }
+    ]
+  }
+}
