@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What penalties apply for breaching the prohibited AI practices?",
+    "answer": [
+      {
+        "locator": "Article 99",
+        "score": 9.835350295638603,
+        "passage": "AI Act Explorer Chapter XII: Penalties Article 99 : Penalties In accordance with the terms and conditions laid down in this Regulation, Member States shall lay down the rules on penalties and other enforcement measures, which may also include administrative fines, warnings and non-monetary measures, applicable to any infringement of this Regulation by operators, and shall take all measures necessary to ensure that th"
+      }
+    ]
+  },
+  {
+    "question": "What are the data governance requirements for high-risk AI systems?",
+    "answer": [
+      {
+        "locator": "Article 26 (part 2)",
+        "score": 9.153696318786455,
+        "passage": "Article 79 (1), they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority , and shall suspend the use of that system. Where deployers have identified a serious incident , they shall also immediately inform first the provider , and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to r"
+      }
+    ]
+  },
+  {
+    "question": "What does the NIST generative AI profile say about confabulation?",
+    "answer": [
+      {
+        "locator": "GenAI Profile - front matter",
+        "score": 16.37797034920753,
+        "passage": "NIST Trustworthy and Responsible AI NIST AI 600-1 Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile This publication is available free of charge from: https://doi.org/10.6028/NIST.AI.600-1 NIST Trustworthy and Responsible AI NIST AI 600-1 Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile This publication is available free of charg"
+      }
+    ]
+  },
+  {
+    "question": "What human oversight measures are required for high-risk AI systems?",
+    "answer": [
+      {
+        "locator": "Article 14",
+        "score": 14.048631798085589,
+        "passage": "AI Act Explorer Chapter III: High-Risk AI Systems Section 2: Requirements for high-risk AI systems Article 14 : Human Oversight High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use. Human oversight shall aim to prevent or minimise the risks to hea"
+      }
+    ]
+  }
+]
