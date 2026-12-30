@@ -1,0 +1,9 @@
+{
+  "chunks": 413,
+  "words": 107917,
+  "by_corpus": {
+    "ai_act": 260,
+    "nist": 153
+  },
+  "mean_chunk_words": 261.3
+}
